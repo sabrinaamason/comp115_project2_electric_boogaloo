@@ -107,7 +107,7 @@ drawMap()
 
 def up():
     '''For moving up'''
-    global myarr # the global keyword allows for the modification of the global variables.
+    global myarr 
     global row
     global col
     global coins
@@ -237,8 +237,7 @@ def countdown(time):
         t.write('Click Screen',align='center', font='courier')
         wn.onclick(t.clear())
         wn.onclick(lambda x, y: countdown(30))
-    
-#I NEED TO MAKE IT SO THAT ONLY AFTER YOU CLICK CAN YOU MOVE THE PLAYER!! BOOLEANS?        
+           
 
 
 '''Oh so you actually want to use the keys to play? ugh...fiiiineee'''
