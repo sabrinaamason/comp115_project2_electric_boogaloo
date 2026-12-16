@@ -43,7 +43,7 @@ row = 1
 turtle.hideturtle()
 
 '''Opening the map file''' #following 'dungeon Crawler Overworld' tutorial: ttps://workshops.hackclub.com/dungeon_crawler/
-f = open('comp_projects/project_2/map.txt', 'r') # allows the reading of  a text file in python.
+f = open('map.txt', 'r') # allows the reading of  a text file in python.
 
 while(True):
     tempLine = f.readline()
