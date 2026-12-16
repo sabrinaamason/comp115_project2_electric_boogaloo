@@ -1,4 +1,4 @@
-'''MMMMM yummy yummy gold.... Oh crap! there is a time limit!'''
+'''A simple gold gathering dungeon crawler'''
 
 
 import turtle
