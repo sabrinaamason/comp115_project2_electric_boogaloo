@@ -62,10 +62,6 @@ class Info():
             turtle.write(line, font=('Courier', 12))
             y -= 40
 
-
-        
-
-
 keys = 0
 coins = 0
 myarr =[] 
